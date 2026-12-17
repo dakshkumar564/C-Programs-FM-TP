@@ -17,8 +17,10 @@ int main()
         {
             printf(" ");
         }
-        for(stars=0;stars<2*rows-1;stars++)
-        {
+        for(stars=0;stars<rows;stars++){
+            if (stars>0){
+                printf(" ");}
+        
             printf("*");
         }
         printf("\n");
